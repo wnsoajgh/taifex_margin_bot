@@ -1,5 +1,5 @@
 {
- "updated_at": "2026/12/10",
+ "updated_at": "2026/12/11",
  "contracts": [
   {
    "code": "DFF",
@@ -2757,10 +2757,10 @@
    "name": "立端期貨",
    "underlying_name": "立端科技股份有限公司",
    "category": "stock",
-   "level": "級距1",
-   "clearing_rate": 0.1,
-   "maintenance_rate": 0.1035,
-   "initial_rate": 0.135
+   "level": "級距3",
+   "clearing_rate": 0.15,
+   "maintenance_rate": 0.1553,
+   "initial_rate": 0.2025
   },
   {
    "code": "MQF",
@@ -3561,6 +3561,26 @@
    "clearing_amount": 10000,
    "maintenance_amount": 11000,
    "initial_amount": 14000
+  },
+  {
+   "code": "VXF",
+   "stock_id": "00981A",
+   "name": "主動統一台股增長ETF期貨",
+   "underlying_name": "統一台股增長主動式ETF證券投資信託基金",
+   "category": "etf",
+   "clearing_amount": 30000,
+   "maintenance_amount": 32000,
+   "initial_amount": 41000
+  },
+  {
+   "code": "VYF",
+   "stock_id": "00991A",
+   "name": "主動復華未來50ETF期貨",
+   "underlying_name": "復華台灣未來50主動式ETF證券投資信託基金",
+   "category": "etf",
+   "clearing_amount": 19000,
+   "maintenance_amount": 20000,
+   "initial_amount": 26000
   }
  ]
 }
