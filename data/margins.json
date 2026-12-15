@@ -1,5 +1,5 @@
 {
- "updated_at": "2026/12/11",
+ "updated_at": "2026/12/15",
  "contracts": [
   {
    "code": "DFF",
@@ -1272,10 +1272,10 @@
    "name": "兆赫期貨",
    "underlying_name": "兆赫電子股份有限公司",
    "category": "stock",
-   "level": "",
-   "clearing_rate": 0.225,
-   "maintenance_rate": 0.2329,
-   "initial_rate": 0.3038
+   "level": "級距3",
+   "clearing_rate": 0.15,
+   "maintenance_rate": 0.1553,
+   "initial_rate": 0.2025
   },
   {
    "code": "UTF",
@@ -2065,9 +2065,9 @@
    "underlying_name": "力旺電子股份有限公司",
    "category": "stock",
    "level": "",
-   "clearing_rate": 0.225,
-   "maintenance_rate": 0.2329,
-   "initial_rate": 0.3038
+   "clearing_rate": 0.3,
+   "maintenance_rate": 0.3105,
+   "initial_rate": 0.405
   },
   {
    "code": "RSF",
@@ -2076,9 +2076,9 @@
    "underlying_name": "力旺電子股份有限公司",
    "category": "stock",
    "level": "",
-   "clearing_rate": 0.225,
-   "maintenance_rate": 0.2329,
-   "initial_rate": 0.3038
+   "clearing_rate": 0.3,
+   "maintenance_rate": 0.3105,
+   "initial_rate": 0.405
   },
   {
    "code": "QDF",
