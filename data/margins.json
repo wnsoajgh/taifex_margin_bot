@@ -1,5 +1,5 @@
 {
- "updated_at": "2026/12/15",
+ "updated_at": "2026/12/16",
  "contracts": [
   {
    "code": "DFF",
@@ -2714,9 +2714,9 @@
    "underlying_name": "聯茂電子股份有限公司",
    "category": "stock",
    "level": "",
-   "clearing_rate": 0.32,
-   "maintenance_rate": 0.3312,
-   "initial_rate": 0.432
+   "clearing_rate": 0.16,
+   "maintenance_rate": 0.1656,
+   "initial_rate": 0.216
   },
   {
    "code": "UVF",
@@ -2893,17 +2893,6 @@
    "clearing_rate": 0.17,
    "maintenance_rate": 0.176,
    "initial_rate": 0.2295
-  },
-  {
-   "code": "RLF",
-   "stock_id": "6443",
-   "name": "元晶期貨",
-   "underlying_name": "元晶太陽能科技股份有限公司",
-   "category": "stock",
-   "level": "級距3",
-   "clearing_rate": 0.15,
-   "maintenance_rate": 0.1553,
-   "initial_rate": 0.2025
   },
   {
    "code": "UPF",
