@@ -1,5 +1,5 @@
 {
- "updated_at": "2026/12/16",
+ "updated_at": "2026/12/18",
  "contracts": [
   {
    "code": "DFF",
@@ -2064,10 +2064,10 @@
    "name": "力旺期貨",
    "underlying_name": "力旺電子股份有限公司",
    "category": "stock",
-   "level": "",
-   "clearing_rate": 0.3,
-   "maintenance_rate": 0.3105,
-   "initial_rate": 0.405
+   "level": "級距3",
+   "clearing_rate": 0.15,
+   "maintenance_rate": 0.1553,
+   "initial_rate": 0.2025
   },
   {
    "code": "RSF",
@@ -2075,10 +2075,10 @@
    "name": "小型力旺期貨",
    "underlying_name": "力旺電子股份有限公司",
    "category": "stock",
-   "level": "",
-   "clearing_rate": 0.3,
-   "maintenance_rate": 0.3105,
-   "initial_rate": 0.405
+   "level": "級距3",
+   "clearing_rate": 0.15,
+   "maintenance_rate": 0.1553,
+   "initial_rate": 0.2025
   },
   {
    "code": "QDF",
@@ -2757,10 +2757,10 @@
    "name": "立端期貨",
    "underlying_name": "立端科技股份有限公司",
    "category": "stock",
-   "level": "級距3",
-   "clearing_rate": 0.15,
-   "maintenance_rate": 0.1553,
-   "initial_rate": 0.2025
+   "level": "級距1",
+   "clearing_rate": 0.1,
+   "maintenance_rate": 0.1035,
+   "initial_rate": 0.135
   },
   {
    "code": "MQF",
@@ -2801,10 +2801,10 @@
    "name": "台燿期貨",
    "underlying_name": "台燿科技股份有限公司",
    "category": "stock",
-   "level": "級距3",
-   "clearing_rate": 0.15,
-   "maintenance_rate": 0.1553,
-   "initial_rate": 0.2025
+   "level": "",
+   "clearing_rate": 0.225,
+   "maintenance_rate": 0.2329,
+   "initial_rate": 0.3038
   },
   {
    "code": "KEF",
@@ -3099,9 +3099,9 @@
    "underlying_name": "南亞電路板股份有限公司",
    "category": "stock",
    "level": "",
-   "clearing_rate": 0.17,
-   "maintenance_rate": 0.176,
-   "initial_rate": 0.2295
+   "clearing_rate": 0.255,
+   "maintenance_rate": 0.2639,
+   "initial_rate": 0.3443
   },
   {
    "code": "QSF",
@@ -3110,9 +3110,9 @@
    "underlying_name": "南亞電路板股份有限公司",
    "category": "stock",
    "level": "",
-   "clearing_rate": 0.17,
-   "maintenance_rate": 0.176,
-   "initial_rate": 0.2295
+   "clearing_rate": 0.255,
+   "maintenance_rate": 0.2639,
+   "initial_rate": 0.3443
   },
   {
    "code": "NVF",
